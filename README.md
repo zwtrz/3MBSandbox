@@ -6,6 +6,8 @@ Protótipo experimental arquivado. O desenvolvimento ativo foi encerrado. Compre
 
 **Áudio da versão pública:** a compilação a partir deste repositório usa efeitos procedurais. Ela não inclui os sons originais dos builds históricos, como as gravações e amostras geradas do banco ADPCM.
 
+Os modelos atuais de veículos, personagens e ferramentas são provisórios. O projeto previa modelos finais com direção do proprietário, apoio de outras ferramentas de IA e reconstrução local na abertura do jogo, inspirada em `.kkrieger`.
+
 Em **New Game**, a versão Living v7 cria um mundo com ruas, casas, escritórios e tráfego. É possível abrir portas e armários, pegar objetos, dirigir, transportar carga, operar torneiras e negociar com um comerciante. A progressão inclui uma entrega inicial e um percurso experimental de propriedade, contestação e venda. O alcance desses sistemas depende do local e da seed.
 
 | Ação | Controle |

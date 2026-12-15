@@ -26,4 +26,6 @@ Network v5, Neighborhood v6 e Living v7 são versões de geração. Slots antigo
 
 Veículos usam receitas de forma e chassi, com rodas animadas pelo deslocamento. Trânsito próximo pode usar corpos físicos, e o tráfego distante usa representação simplificada. A geometria de edifícios é paramétrica, com regras e predefinições de planta, fachada e uso. O conjunto inclui parâmetros feitos à mão e variações por seed. O banco de amostras é IMA ADPCM, com clipes de origens distintas. O áudio de água do preview usa o mixer e síntese procedural.
 
+Os modelos de veículos, personagens e ferramentas que aparecem no protótipo foram criados como placeholders. O proprietário planejava dirigir pessoalmente a criação dos modelos finais com outros tipos de ferramentas de IA. A intenção, seguindo a proposta inicial inspirada em `.kkrieger`, era converter os modelos finais em receitas compactas e reconstruir a geometria ao abrir o jogo. As ferramentas de IA seriam usadas na autoria. O executável continuaria independente delas. Essa etapa de produção final ficou como proposta.
+
 O harness Python com Git, estado SQLite e ferramentas MCP, os goals, as notas em Markdown/Obsidian e a busca QMD foram usados no desenvolvimento. O executável e a compilação nativa dispensam essas ferramentas e serviços.
