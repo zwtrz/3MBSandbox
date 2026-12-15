@@ -2,7 +2,7 @@
 
 ## Português
 
-Geometria, materiais, veículos, personagens e parte do áudio são reconstruídos por código e parâmetros. Os candidatos Living v7 e preview de água usam `game/rev11_audio.hpp`, um banco compacto de amostras mono a 48 kHz com IMA ADPCM. Os arquivos de referência e pesos ficam fora da distribuição.
+Geometria, materiais, veículos, personagens e parte do áudio são reconstruídos por código e parâmetros. As compilações históricas de Living v7 e do preview de água usam `game/rev11_audio.hpp`, um banco compacto de amostras mono a 48 kHz com IMA ADPCM. As builds públicas usam áudio procedural e não incluem o banco de sons originais. Os arquivos de referência e pesos ficam fora da distribuição.
 
 Onze eventos do banco são atribuídos a Stable Audio 3 Small SFX. Os onze eventos têm registros de geração por seed com a revisão `05ca3857881c94a2b84026b1111c537d78f5f9f0` e parâmetros registrados. Os doze arquivos de origem do banco, incluindo a gravação, foram verificados por hash. A remontagem reproduziu o cabeçalho ADPCM byte a byte. A licença efetiva do artefato de modelo prevê termos para uso do material do modelo, registro quando aplicável a uso comercial, e titularidade de saídas entre as partes na medida permitida por lei. O proprietário informou uso de demonstração e teste sem intenção de venda. A confirmação do aceite aplicável segue pendente. [Licença da revisão do modelo](https://huggingface.co/stabilityai/stable-audio-3-small-sfx/blob/05ca3857881c94a2b84026b1111c537d78f5f9f0/LICENSE.md).
 
@@ -12,7 +12,7 @@ A [licença MIT](LICENSE) cobre o código e a documentação próprios na medida
 
 ## English
 
-Code and parameters reconstruct geometry, materials, vehicles, characters, and some audio. Living v7 and the water preview use `game/rev11_audio.hpp`, a compact 48 kHz mono IMA ADPCM sample bank. Reference files and model weights stay outside distribution.
+Code and parameters reconstruct geometry, materials, vehicles, characters, and some audio. The historical Living v7 and water preview builds use `game/rev11_audio.hpp`, a compact 48 kHz mono IMA ADPCM sample bank. Public builds use procedural audio and exclude the original sound bank. Reference files and model weights stay outside distribution.
 
 Eleven events in the bank are attributed to Stable Audio 3 Small SFX. All eleven events have generation records by seed at revision `05ca3857881c94a2b84026b1111c537d78f5f9f0` with parameters recorded. The twelve bank source files, including the recording, were verified by hash. Repacking reproduced the ADPCM header byte for byte. The license for that model artifact contains terms for use of model materials, registration where applicable to commercial use, and ownership of outputs as between the parties to the extent permitted by law. The owner reported demonstration and testing use with no intent to sell. Confirmation of the applicable acceptance remains pending. [License at the model revision](https://huggingface.co/stabilityai/stable-audio-3-small-sfx/blob/05ca3857881c94a2b84026b1111c537d78f5f9f0/LICENSE.md).
 

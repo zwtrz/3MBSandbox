@@ -12,6 +12,15 @@
 
 The audit sampled 12 seeds × 4 regions. In v6, 308 of 595 houses were flagged. In Living v7, 776 buildings passed including offices, with 318 one-floor, 376 two-floor, and 82 three-floor buildings. The checks covered 1,295 tap approaches and 579 structural signatures based on area and adjacency. Coverage describes circulation and structure in the samples, with furnishing still incomplete. On seeds 42 and 137, the tours reached 8 and 10 house rooms and 15 and 12 mixed-use rooms, respectively. Cargo and trade routes exercised chunk eviction and return with no measured drift or duplicate reward.
 
+## Public builds with procedural audio
+
+| Variant | Built commit | Release CTest | EXE bytes | EXE SHA-256 |
+|---|---|---:|---:|---|
+| [Living v7](../evidence/public-procedural-living.txt) | `240a507` | 48/48 in 255.02 s | 2,911,744 | `7e1c993bdff89b4add59b605e26589314ecb866a9c75e887da6a6d9c6ba1cbd4` |
+| [Water preview](../evidence/public-procedural-water.txt) | `2033f4d` | 48/48 in 254.48 s | 2,913,280 | `aa9a725b813ad038c455cc0a6b04b02df70fc249da0a33cdd514e0baff629a23` |
+
+Both builds came from clean copies without the original bank. Both passed the seed 42 replay from a directory containing only the EXE. The audio proof confirmed procedural synthesis and zero reference clips. The hashes identify these rebuilds, which differ from the historical builds.
+
 ## Closure rebuild
 
 A clean copy of `01ddc78`, with all files required by the suite including the historical E11 fixture, passed 48/48 in 250.95 s. A seed 42 replay returned exit code zero from a directory initially containing only the EXE. The save profile was isolated. The rebuilt executable is 3,003,392 bytes and its SHA-256 is `E7928F2B5A36FD43ED0238EA929C62CDD8673FE601DF074C550C15C39A4F9DBB`. This verification applies to the rebuild. [Selected log](../evidence/closure-living-ctest.txt).

@@ -12,6 +12,15 @@
 
 A auditoria varreu 12 seeds × 4 regiões. Em v6, 308 de 595 casas foram sinalizadas. Em Living v7, o teste passou para 776 edifícios incluindo escritórios, sendo 318 de um piso, 376 de dois e 82 de três. Houve 1.295 posições verificadas de acesso a torneiras e 579 assinaturas estruturais baseadas em área e adjacência. A cobertura mede circulação e estrutura nas amostras, com mobiliário ainda incompleto. Nas seeds 42 e 137, os percursos entraram em 8 e 10 cômodos residenciais e 15 e 12 cômodos de edifícios mistos, respectivamente. Carga e comércio foram exercitados com descarregamento de chunks e retorno sem deriva medida ou recompensa duplicada.
 
+## Builds públicas com áudio procedural
+
+| Variante | Commit compilado | CTest Release | Bytes do EXE | SHA-256 do EXE |
+|---|---|---:|---:|---|
+| [Living v7](../evidence/public-procedural-living.txt) | `240a507` | 48/48 em 255,02 s | 2,911,744 | `7e1c993bdff89b4add59b605e26589314ecb866a9c75e887da6a6d9c6ba1cbd4` |
+| [Water preview](../evidence/public-procedural-water.txt) | `2033f4d` | 48/48 em 254,48 s | 2,913,280 | `aa9a725b813ad038c455cc0a6b04b02df70fc249da0a33cdd514e0baff629a23` |
+
+As duas builds foram feitas a partir de cópias limpas, sem o banco original. Ambas passaram no replay da seed 42 a partir de uma pasta contendo apenas o EXE. A prova de áudio confirmou a síntese procedural e zero clipes de referência. Os hashes identificam essas recompilações, que são distintas dos builds históricos.
+
 ## Recompilação de encerramento
 
 Uma cópia limpa de `01ddc78`, com os arquivos exigidos pela suíte incluindo o fixture histórico E11, passou 48/48 em 250,95 s. Um replay da seed 42 saiu com código zero em uma pasta que inicialmente continha só o EXE. O perfil de saves foi isolado. O executável recompilado tem 3.003.392 bytes e SHA-256 `E7928F2B5A36FD43ED0238EA929C62CDD8673FE601DF074C550C15C39A4F9DBB`. Esta verificação se refere à recompilação. [Log selecionado](../evidence/closure-living-ctest.txt).
