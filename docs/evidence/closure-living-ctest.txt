@@ -1,0 +1,98 @@
+      Start  1: physics_integration
+ 1/48 Test  #1: physics_integration ..............   Passed    0.15 sec
+      Start  2: physics_e11_input
+ 2/48 Test  #2: physics_e11_input ................   Passed    0.02 sec
+      Start  3: office_42
+ 3/48 Test  #3: office_42 ........................   Passed    1.72 sec
+      Start  4: wheels_42
+ 4/48 Test  #4: wheels_42 ........................   Passed    0.62 sec
+      Start  5: circulation_42
+ 5/48 Test  #5: circulation_42 ...................   Passed    1.14 sec
+      Start  6: living_42
+ 6/48 Test  #6: living_42 ........................   Passed   10.70 sec
+      Start  7: neighborhood_42
+ 7/48 Test  #7: neighborhood_42 ..................   Passed   10.24 sec
+      Start  8: sandbox_42
+ 8/48 Test  #8: sandbox_42 .......................   Passed   10.39 sec
+      Start  9: trade_42
+ 9/48 Test  #9: trade_42 .........................   Passed    0.86 sec
+      Start 10: queue_42
+10/48 Test #10: queue_42 .........................   Passed    1.09 sec
+      Start 11: replay_42
+11/48 Test #11: replay_42 ........................   Passed    2.98 sec
+      Start 12: world_42
+12/48 Test #12: world_42 .........................   Passed   15.23 sec
+      Start 13: doors_42
+13/48 Test #13: doors_42 .........................   Passed    7.02 sec
+      Start 14: delivery_42
+14/48 Test #14: delivery_42 ......................   Passed    0.68 sec
+      Start 15: slope_42
+15/48 Test #15: slope_42 .........................   Passed    0.34 sec
+      Start 16: household_42
+16/48 Test #16: household_42 .....................   Passed    0.46 sec
+      Start 17: timber_42
+17/48 Test #17: timber_42 ........................   Passed    1.11 sec
+      Start 18: network_42
+18/48 Test #18: network_42 .......................   Passed   14.30 sec
+      Start 19: regional_42
+19/48 Test #19: regional_42 ......................   Passed   13.03 sec
+      Start 20: ridge_42
+20/48 Test #20: ridge_42 .........................   Passed    4.09 sec
+      Start 21: office_137
+21/48 Test #21: office_137 .......................   Passed    1.32 sec
+      Start 22: wheels_137
+22/48 Test #22: wheels_137 .......................   Passed    0.62 sec
+      Start 23: circulation_137
+23/48 Test #23: circulation_137 ..................   Passed    1.19 sec
+      Start 24: living_137
+24/48 Test #24: living_137 .......................   Passed    9.87 sec
+      Start 25: neighborhood_137
+25/48 Test #25: neighborhood_137 .................   Passed   11.40 sec
+      Start 26: sandbox_137
+26/48 Test #26: sandbox_137 ......................   Passed   11.40 sec
+      Start 27: trade_137
+27/48 Test #27: trade_137 ........................   Passed    0.86 sec
+      Start 28: queue_137
+28/48 Test #28: queue_137 ........................   Passed    1.07 sec
+      Start 29: replay_137
+29/48 Test #29: replay_137 .......................   Passed    3.02 sec
+      Start 30: world_137
+30/48 Test #30: world_137 ........................   Passed   15.25 sec
+      Start 31: doors_137
+31/48 Test #31: doors_137 ........................   Passed    7.01 sec
+      Start 32: delivery_137
+32/48 Test #32: delivery_137 .....................   Passed    0.65 sec
+      Start 33: slope_137
+33/48 Test #33: slope_137 ........................   Passed    0.32 sec
+      Start 34: household_137
+34/48 Test #34: household_137 ....................   Passed    0.44 sec
+      Start 35: timber_137
+35/48 Test #35: timber_137 .......................   Passed    1.11 sec
+      Start 36: network_137
+36/48 Test #36: network_137 ......................   Passed   19.75 sec
+      Start 37: regional_137
+37/48 Test #37: regional_137 .....................   Passed   13.07 sec
+      Start 38: ridge_137
+38/48 Test #38: ridge_137 ........................   Passed    3.98 sec
+      Start 39: reference_audio
+39/48 Test #39: reference_audio ..................   Passed    0.05 sec
+      Start 40: input_audio_42
+40/48 Test #40: input_audio_42 ...................   Passed    0.60 sec
+      Start 41: clerk_lesson
+41/48 Test #41: clerk_lesson .....................   Passed    3.70 sec
+      Start 42: clerk_lesson_137
+42/48 Test #42: clerk_lesson_137 .................   Passed    3.72 sec
+      Start 43: network_junctions
+43/48 Test #43: network_junctions ................   Passed    2.40 sec
+      Start 44: expansion_42
+44/48 Test #44: expansion_42 .....................   Passed   12.93 sec
+      Start 45: expansion_137
+45/48 Test #45: expansion_137 ....................   Passed   13.99 sec
+      Start 46: expansion_999
+46/48 Test #46: expansion_999 ....................   Passed   12.87 sec
+      Start 47: network_buildings
+47/48 Test #47: network_buildings ................   Passed    1.72 sec
+      Start 48: network_shop
+48/48 Test #48: network_shop .....................   Passed    0.43 sec
+100% tests passed, 0 tests failed out of 48
+Total Test time (real) = 250.95 sec

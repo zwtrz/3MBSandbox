@@ -1,0 +1,6 @@
+exit=0 compressedgame.exe --tour-proof OUTPUT --seed 42
+exit=0 compressedgame.exe --tour-proof OUTPUT --seed 137
+exit=0 compressedgame.exe --office-proof OUTPUT --seed 42
+exit=0 compressedgame.exe --office-proof OUTPUT --seed 137
+exit=0 compressedgame.exe --input-audio-proof OUTPUT --seed 42
+exit=0 compressedgame.exe --sound-proof OUTPUT --seed 42

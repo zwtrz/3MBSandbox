@@ -1,0 +1,62 @@
+[
+  {
+    "name": "city-0-neighborhood",
+    "frames": 14841,
+    "fps": 549.41,
+    "median": 0.791,
+    "p95": 11.9912,
+    "p99": 17.7174,
+    "low": 55.72,
+    "gpu": 1.773,
+    "focus": 0.0,
+    "present": 1.6,
+    "max_install_us": 20857.0,
+    "traffic": 6.25,
+    "config": "width=1920 height=1080 vsync=0 qpc_hz=10000000 peak_working_set=77279232 driving=0 speed_mps=0 peak_chunks=35 peak_bodies=1407 audio_thread_cpu_ms=93.75 generated_chunks=35 generated_total_us=32378 generated_max_us=2495"
+  },
+  {
+    "name": "city-1-living",
+    "frames": 15134,
+    "fps": 560.26,
+    "median": 0.794,
+    "p95": 11.9532,
+    "p99": 17.6881,
+    "low": 55.77,
+    "gpu": 1.734,
+    "focus": 0.0,
+    "present": 1.565,
+    "max_install_us": 24479.0,
+    "traffic": 6.26,
+    "config": "width=1920 height=1080 vsync=0 qpc_hz=10000000 peak_working_set=73629696 driving=0 speed_mps=0 peak_chunks=35 peak_bodies=1502 audio_thread_cpu_ms=109.375 generated_chunks=35 generated_total_us=35434 generated_max_us=2604"
+  },
+  {
+    "name": "city-2-living",
+    "frames": 14921,
+    "fps": 552.84,
+    "median": 0.794,
+    "p95": 11.9804,
+    "p99": 17.6404,
+    "low": 55.59,
+    "gpu": 1.763,
+    "focus": 0.0,
+    "present": 1.589,
+    "max_install_us": 23389.0,
+    "traffic": 6.2,
+    "config": "width=1920 height=1080 vsync=0 qpc_hz=10000000 peak_working_set=73830400 driving=0 speed_mps=0 peak_chunks=35 peak_bodies=1502 audio_thread_cpu_ms=187.5 generated_chunks=35 generated_total_us=37540 generated_max_us=3022"
+  },
+  {
+    "name": "city-3-neighborhood",
+    "frames": 15002,
+    "fps": 555.43,
+    "median": 0.79,
+    "p95": 11.9699,
+    "p99": 17.7256,
+    "low": 55.75,
+    "gpu": 1.752,
+    "focus": 0.0,
+    "present": 1.567,
+    "max_install_us": 20996.0,
+    "traffic": 6.29,
+    "config": "width=1920 height=1080 vsync=0 qpc_hz=10000000 peak_working_set=70787072 driving=0 speed_mps=0 peak_chunks=35 peak_bodies=1407 audio_thread_cpu_ms=140.625 generated_chunks=35 generated_total_us=35981 generated_max_us=2956"
+  }
+]

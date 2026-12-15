@@ -1,0 +1,14 @@
+/build/
+/deps/
+/dist/
+/.local/
+/.handoff/
+*.exe
+*.dll
+*.pdb
+*.sav
+*.sav.auto
+*.sqlite*
+*.log
+*.safetensors
+__pycache__/
