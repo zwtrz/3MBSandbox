@@ -16,4 +16,6 @@ Living v7 is the main candidate (proposed `v0.14-archive`). **New Game** uses Li
 | Water preview, 6/6 | `7a246d3f8e0e1fb42147296a0f5a2763c39fc199` | 3,004,928 | `0C69F7C19DFEA7F8E3F1E8F916D13A2BC0718E042E417228E1536BC5FEC046D4` |
 | Rev13, 40/40 | `4b6640aec2fd9e0713eeee60864134ad96a3ace6` | 2,934,272 | `5CE7A91ACCCD40D9C5C17035BE059100BB6D9AB80C2D8E5D43D3BAD606E1F205` |
 
-Os hashes acima foram conferidos nos arquivos históricos. O snapshot proposto usará uma raiz Git nova com mapeamento para os commits originais. / The hashes above were verified against the historical files. The proposed snapshot will have a new Git root mapped to the original commits.
+Os hashes acima foram conferidos nos arquivos históricos. O snapshot de código Living v7 em `main` vem de `01ddc78`. O snapshot do preview em `codex/water-preview` vem de `7a246d3`. Ambos deixam o banco ADPCM no arquivo privado.
+
+The hashes above were verified against the historical files. The Living v7 code snapshot on `main` comes from `01ddc78`. The preview snapshot on `codex/water-preview` comes from `7a246d3`. Both keep the ADPCM bank in the private archive.

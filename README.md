@@ -16,7 +16,7 @@ Em **New Game**, a versão Living v7 cria um mundo com ruas, casas, escritórios
 | Mapa, inventário, pausa | Tab, I, Esc |
 | Salvar e carregar rapidamente | F5, F9 |
 
-Living v7 é o candidato principal. A prévia de água acrescenta áudio posicional e gotas, com seis verificações focadas. [Notas e hashes](docs/releases/LIVING.md). Esta publicação inicial reúne documentação e evidências. A fonte do jogo, as imagens e os downloads permanecem no arquivo privado.
+Living v7 é o candidato principal. A prévia de água acrescenta áudio posicional e gotas, com seis verificações focadas. [Notas e hashes](docs/releases/LIVING.md). O código C++, os shaders, o CMake e os testes estão disponíveis. Living v7 está na branch principal. A [prévia de água](https://github.com/zwtrz/3MBSandbox/tree/codex/water-preview) tem um snapshot separado. O banco de áudio embutido e os executáveis permanecem privados. A compilação histórica requer esse banco.
 
 - [História do desenvolvimento](docs/pt-BR/DESENVOLVIMENTO.md)
 - [Arquitetura](docs/pt-BR/ARQUITETURA.md)

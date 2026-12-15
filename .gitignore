@@ -12,3 +12,6 @@
 *.log
 *.safetensors
 __pycache__/
+
+# Embedded sample bank held for distribution review.
+/game/rev11_audio.hpp

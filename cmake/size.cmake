@@ -1,0 +1,5 @@
+file(SIZE "${PROGRAM}" bytes)
+message(STATUS "Native executable: ${bytes} bytes")
+if(bytes GREATER_EQUAL 15000000)
+  message(FATAL_ERROR "Executable exceeds the 15,000,000-byte limit.")
+endif()

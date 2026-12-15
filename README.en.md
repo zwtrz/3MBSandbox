@@ -16,7 +16,7 @@ In **New Game**, Living v7 creates a world with streets, homes, offices, and tra
 | Map, inventory, pause | Tab, I, Esc |
 | Quick save and load | F5, F9 |
 
-Living v7 is the main candidate. The water preview adds positional audio and droplets, with six focused checks. [Notes and hashes](docs/releases/LIVING.md). This initial publication contains documentation and evidence. Game source, images, and downloads remain in the private archive.
+Living v7 is the main candidate. The water preview adds positional audio and droplets, with six focused checks. [Notes and hashes](docs/releases/LIVING.md). The C++ code, shaders, CMake build, and tests are available. The main branch contains Living v7. The [water preview](https://github.com/zwtrz/3MBSandbox/tree/codex/water-preview) has a separate snapshot. The embedded audio bank and executables remain private. The historical build requires that bank.
 
 - [Development history](docs/en/DEVELOPMENT.md)
 - [Architecture](docs/en/ARCHITECTURE.md)
