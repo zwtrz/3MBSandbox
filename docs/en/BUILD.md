@@ -2,9 +2,9 @@
 
 # Build and run
 
-The public snapshot includes code, shaders, CMake, and tests. Reproducing the historical build also requires the ADPCM bank `game/rev11_audio.hpp`, included directly by `game/sound.cpp`. That header remains private while distribution is under review. The commands below describe the build verified from complete copies. With only the public files, compilation will fail when it reaches the audio header. The verified configuration uses Visual Studio Build Tools 18 2026, the **Desktop development with C++** workload, x64 MSVC 14.50.35717, Windows SDK 10.0.26100.0 with `fxc.exe`, CMake 4.2.3-msvc3, and Git. Python is optional for auxiliary tools and the native CTest suite does not invoke it.
+The public checkout includes code, shaders, CMake, and tests. The public build uses procedural effects and excludes the original sounds from the historical builds. The private header `game/rev11_audio.hpp` contains recordings and generated samples. A private copy that contains the header still builds in sample-bank mode. The verified configuration uses Visual Studio Build Tools 18 2026, the **Desktop development with C++** workload, x64 MSVC 14.50.35717, Windows SDK 10.0.26100.0 with `fxc.exe`, CMake 4.2.3-msvc3, and Git. Python is optional for auxiliary tools and the native CTest suite does not invoke it.
 
-With the source and matching bank available, run the following commands from the source root in PowerShell.
+Run the following PowerShell commands from the root of the public checkout.
 
 ```powershell
 git clone https://github.com/jrouwe/JoltPhysics.git deps/JoltPhysics

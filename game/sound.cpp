@@ -1,5 +1,4 @@
 #include "sound.hpp"
-#include "rev11_audio.hpp"
 
 #include <windows.h>
 #include <mmsystem.h>
@@ -16,6 +15,17 @@
 #include <string_view>
 #include <thread>
 #include <vector>
+
+#if __has_include("rev11_audio.hpp")
+#include "rev11_audio.hpp"
+#else
+// The public checkout uses the existing procedural recipes without a sample bank.
+namespace cg::rev11_audio {
+struct Clip { const char* event; std::uint32_t offset,bytes,frames; std::int16_t predictor; };
+inline constexpr std::array<std::uint8_t,0> data{};
+inline constexpr std::array<Clip,0> clips{};
+}
+#endif
 
 namespace cg {
 namespace {
@@ -61,7 +71,7 @@ struct Sound::Impl {
         const std::int16_t* reference{};
         float left{},right{},phase{},rate{1.f};
         int clip{-1};
-        bool footstep{},counted{};
+        bool footstep{},counted{},marker{};
         unsigned cursor{}, count{};
     };
 
@@ -77,7 +87,7 @@ struct Sound::Impl {
     std::atomic<float> master{0.65f}, engineSpeed{-1.f}, engineLoad{}, tireSlip{};
     std::atomic<std::uint32_t> hingeControl{};
     std::atomic<float> mixedHinge{};
-    std::atomic<unsigned> submittedBlocks{};
+    std::atomic<unsigned> submittedBlocks{},proceduralMarkersMixed{};
     std::thread worker;
 
     explicit Impl(bool playback=true) {
@@ -213,6 +223,7 @@ struct Sound::Impl {
         voice.phase=0.f;
         voice.rate=1.f;
         voice.counted=false;
+        voice.marker=event.recipe==Recipe::Marker;
         if(event.clip<0){render(voice,event);return;}
         const auto& pcm=decoded[event.clip];
         float gain=event.gain/std::sqrt(1.f+(event.distance/8.f)*(event.distance/8.f));
@@ -322,6 +333,8 @@ struct Sound::Impl {
                             voice.phase+=voice.rate;
                             voice.cursor=voice.phase<static_cast<float>(voice.count)?static_cast<unsigned>(voice.phase):voice.count;
                         }else{
+                            if(voice.marker&&voice.cursor==0)
+                                proceduralMarkersMixed.fetch_add(1,std::memory_order_relaxed);
                             left+=voice.samples[voice.cursor*2];right+=voice.samples[voice.cursor*2+1];
                             ++voice.cursor;
                         }
@@ -441,6 +454,11 @@ unsigned Sound::referencesMixed(std::string_view event) const{
         if(event.empty()||event==rev11_audio::clips[i].event)count+=impl->mixed[i].load(std::memory_order_relaxed);
     return count;
 }
+unsigned Sound::markersMixed() const{
+    if constexpr(rev11_audio::clips.empty())
+        return impl->proceduralMarkersMixed.load(std::memory_order_relaxed);
+    return referencesMixed("marker");
+}
 bool Sound::writeReferenceTrace(const std::filesystem::path& path) const{
     std::ofstream out(path);
     out<<"event,mixed_voices\n";
@@ -497,7 +515,9 @@ int Sound::exportProof(const std::filesystem::path& folder){
         pcmBytes+=size;
         log<<"reference "<<rev11_audio::clips[i].event<<" frames="<<clip.size()<<"\n";
     }
-    log<<"reference_codec=ima-adpcm-4bit reference_clips="<<bank->decoded.size()
+    log<<"audio_mode="<<(rev11_audio::clips.empty()?"procedural":"sample-bank")<<'\n';
+    log<<"reference_codec="<<(rev11_audio::clips.empty()?"none":"ima-adpcm-4bit")
+       <<" reference_clips="<<bank->decoded.size()
        <<" packed_bytes="<<rev11_audio::data.size()<<" decoded_pcm_bytes="<<pcmBytes
        <<" decode_ms="<<bank->decodeMs<<'\n';
     return out&&log?0:1;

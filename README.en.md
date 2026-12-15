@@ -4,6 +4,8 @@
 
 Archived experimental prototype. Active development has ended. Compressedgame explores a procedural sandbox with physics, interiors, and interactions in one native executable under 15,000,000 bytes. The preserved version targets Windows x64, uses Direct3D 11, and runs offline. The game is in English.
 
+**Public build audio:** builds from this repository use procedural effects. The original sounds from the historical builds, including recordings and generated samples in the ADPCM bank, are excluded.
+
 In **New Game**, Living v7 creates a world with streets, homes, offices, and traffic. You can open doors and cabinets, pick up objects, drive, carry cargo, operate taps, and trade with a clerk. Progression includes an introductory delivery and an experimental ownership, dispute, and sale route. The scope of these systems varies by location and seed.
 
 | Action | Control |
@@ -16,7 +18,7 @@ In **New Game**, Living v7 creates a world with streets, homes, offices, and tra
 | Map, inventory, pause | Tab, I, Esc |
 | Quick save and load | F5, F9 |
 
-Living v7 is the main candidate. The water preview adds positional audio and droplets, with six focused checks. [Notes and hashes](docs/releases/LIVING.md). The C++ code, shaders, CMake build, and tests are available. The main branch contains Living v7. The [water preview](https://github.com/zwtrz/3MBSandbox/tree/codex/water-preview) has a separate snapshot. The embedded audio bank and executables remain private. The historical build requires that bank.
+Living v7 is the main candidate. The water preview adds positional audio and droplets, with six focused checks. [Notes and hashes](docs/releases/LIVING.md). The C++ code, shaders, CMake build, and tests are available. The main branch contains Living v7. The [water preview](https://github.com/zwtrz/3MBSandbox/tree/codex/water-preview) has a separate snapshot. The public code builds with procedural audio. The original bank and historical executables remain private.
 
 - [Development history](docs/en/DEVELOPMENT.md)
 - [Architecture](docs/en/ARCHITECTURE.md)

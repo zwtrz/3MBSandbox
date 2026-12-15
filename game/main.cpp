@@ -1934,7 +1934,7 @@ int inputAudioProof(Renderer& renderer,unsigned seed,const std::filesystem::path
     Sleep(60);
     sound.writeReferenceTrace(folder/L"mixed-events.csv");
     const auto finalStats=sound.inputStats();
-    const auto mixedShots=sound.referencesMixed("marker");
+    const auto mixedShots=sound.markersMixed();
     const bool passed=emptyESafe&&ePicked&&eDropped&&againPicked&&shiftDropped&&clerkOpened&&mapSuppressed&&
         eReacquired&&walkedStone&&stoneHard>=2&&doorToggledHolding&&walkedCottageFloor&&cottageFloorHard>=2&&
         walkedToCar&&stowedByE&&unloadedByShiftE&&ePickedBesideCar&&lmbThrew&&thrownWoodImpact&&
