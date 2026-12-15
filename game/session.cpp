@@ -919,7 +919,7 @@ Vec3 Session::mapPointAt(float x,float y) const{
 }
 void Session::step(Input in,float dt){
     ++metrics.ticks;stream();
-    if(!ready()){if(sound)sound->hingeMotion(0,0,{},{},{});return;}
+    if(!ready()){quietMotion();return;}
     if(clearanceOnArrival){
         clearanceOnArrival=false;
         crouched=!driving&&!phy.canStand(feet);
@@ -1208,6 +1208,17 @@ void Session::step(Input in,float dt){
         const auto stats=mob.stats();
         float slip=0;
         for(const auto& tire:stats.tires)if(tire.load>100.f)slip=std::max(slip,std::abs(tire.slip));
+        float flow=0,pan=0;
+        if(!runningTaps.empty())for(const auto& [id,tap]:taps)if(runningTaps.contains(id)){
+            const auto delta=tap.spout-cam.eye;
+            const auto distance=length(delta);
+            const auto volume=(1.f-distance/8.f)/(1.f+dot(delta,delta)*.22f);
+            if(volume>flow){
+                flow=volume;
+                pan=dot(delta,right)/std::max(distance,.01f);
+            }
+        }
+        sound->water(flow,pan);
         sound->vehicle(driving?std::abs(stats.speed):-1.f,std::abs(in.forward),driving?slip*1.5f:0.f);
     }
     if(carried&&!phy.held())notify(L"Prop slipped out of reach");
@@ -1306,6 +1317,15 @@ void Session::draw(float alpha,bool vsync,const Overlay* pauseMenu){
         const float width=.012f+.002f*std::sin((metrics.ticks+alpha)*.74f);
         draws.push_back({0,Role::Decor,Shape::Cylinder,Material::Plaster,
                          {tap.spout-Vec3{0,.136f,0},{}},{width,.136f,width},{.49f,1.48f,2.3f}});
+        if(dot(tap.spout-feet,tap.spout-feet)>25.f)continue;
+        // Short ballistic droplets bounce from the drain inside the bowl.
+        for(int i=0;i<6;++i){
+            const float t=(float((metrics.ticks+2*i)%12)+alpha)/60.f;
+            const float a=2.4f*i;
+            const auto point=tap.spout+Vec3{.43f*t*std::cos(a),-.254f+t*(.98f-4.9f*t),.43f*t*std::sin(a)};
+            draws.push_back({0,Role::Decor,Shape::Box,Material::Plaster,{point,{}},
+                             {.004f,.006f,.004f},{1.2f,1.9f,2.4f}});
+        }
     }
     if(regionalWorld(world.generation()))for(unsigned site=0;site<2;++site){
         const auto property=timberSite(seed,site);
@@ -1705,6 +1725,7 @@ bool Session::save(bool releaseHeld){
 void Session::quietMotion(){
     if(!sound)return;
     sound->hingeMotion(0,0,{},{},{});
+    sound->water(0,0);
     sound->vehicle(-1.f,0.f,0.f);
 }
 bool Session::load(){

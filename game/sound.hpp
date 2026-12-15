@@ -40,6 +40,8 @@ public:
     void reload();
     void dryClick();
     void ui();
+    void water(float gain,float pan);
+    float waterGain() const;
     void vehicle(float speed,float throttle,float slip);
 
     void setEnabled(bool enabled);

@@ -1,4 +1,5 @@
 #include "session.hpp"
+#include "sound.hpp"
 #include "world_network.hpp"
 #include "building_grammar.hpp"
 #include "building_plan.hpp"
@@ -557,7 +558,9 @@ int circulationProof(Renderer& renderer,unsigned seed,const std::filesystem::pat
     const auto door=recipe.entities.front();
     const auto yaw=yawRotation(lot.yaw);
     const auto world=[&](Vec3 p){return lot.center+rotate(yaw,p);};
+    Sound audio;
     Session game(seed,renderer,folder/"tour.sav",generation);
+    game.setSound(audio);
     settle(game);
     auto capture=[&](std::string name){game.draw(1,false);renderer.capture(folder/(name+".bmp"));};
     auto info=[&](const char* event,Vec3 goal){
@@ -650,7 +653,8 @@ int circulationProof(Renderer& renderer,unsigned seed,const std::filesystem::pat
             if(game.hit().id!=tap.id)return fail("target tap",tap.target);
             const auto name="tap-"+std::to_string(map.level)+"-"+std::to_string(tap.id%2);
             game.step({.use=true},tick);walkFrames(game,20);capture(name+"-running");
-            if(game.hint().find(L"turn off tap")==std::wstring::npos)return fail("start tap",tap.target);
+            log<<"water gain="<<audio.waterGain()<<std::endl;
+            if(audio.waterGain()<=0||game.hint().find(L"turn off tap")==std::wstring::npos)return fail("start tap",tap.target);
             if(office){
                 if(!game.save())return fail("save tap",tap.target);
                 game.step({.use=true},tick);walkFrames(game,185);
@@ -659,7 +663,7 @@ int circulationProof(Renderer& renderer,unsigned seed,const std::filesystem::pat
                 if(game.hint().find(L"turn off tap")==std::wstring::npos)return fail("restore tap",tap.target);
             }
             game.step({.use=true},tick);walkFrames(game,2);capture(name+"-off");
-            if(game.hint().find(L"turn on tap")==std::wstring::npos)return fail("stop tap",tap.target);
+            if(audio.waterGain()!=0||game.hint().find(L"turn on tap")==std::wstring::npos)return fail("stop tap",tap.target);
             info(office?"tap restored and closed":"tap closed",tap.target);
             std::reverse(path.begin(),path.end());
             for(auto p:path)if(!follow(p))return fail("return from tap",world(p));

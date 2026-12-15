@@ -77,6 +77,7 @@ struct Sound::Impl {
     std::atomic<float> master{0.65f}, engineSpeed{-1.f}, engineLoad{}, tireSlip{};
     std::atomic<std::uint32_t> hingeControl{};
     std::atomic<float> mixedHinge{};
+    std::atomic<unsigned> waterControl{};
     std::atomic<unsigned> submittedBlocks{};
     std::thread worker;
 
@@ -258,6 +259,7 @@ struct Sound::Impl {
         std::uint32_t noiseState=321u;
         const bool muteTestOutput=GetEnvironmentVariableW(L"COMPRESSEDGAME_MUTE_OUTPUT",nullptr,0)>0;
         float phase=0.f, filtered=0.f, level=0.f, rpm=0.f, skid=0.f;
+        float waterLevel=0,waterSide=0,rush=0,drip=0;
         float hingeLevel=0.f,hingePan=0.f,hingePhase=0.f,hingeNoise=0.f;
         while (run.load(std::memory_order_acquire)) {
             std::array<Event,queueCapacity> events{};
@@ -286,6 +288,9 @@ struct Sound::Impl {
             const float targetRpm=speed>=0.f?30.f+speed*2.4f+10.f*load:0.f;
             const float targetLevel=speed>=0.f?130.f+300.f*load:0.f;
             const float targetSkid=tireSlip.load(std::memory_order_relaxed)*680.f;
+            const auto water=waterControl.load(std::memory_order_relaxed);
+            const float waterTarget=audible?float(water&255u)*4.f:0.f;
+            const float waterPan=float(water>>8)/127.5f-1.f;
             const auto hinge=hingeControl.load(std::memory_order_relaxed);
             const float hingeTarget=audible?float(hinge&255u)*2.7f:0.f;
             const float hingeSide=float((hinge>>8)&255u)/127.5f-1.f;
@@ -310,6 +315,15 @@ struct Sound::Impl {
                     const float hingeSample=hingeLevel*(3.5f*hingeNoise+.29f*std::sin(hingePhase+hingeNoise*5.f));
                     float left=car+hingeSample*(1.f-hingePan)*.5f;
                     float right=car+hingeSample*(1.f+hingePan)*.5f;
+                    if(waterTarget>0||waterLevel>.01f){
+                        waterLevel+=(waterTarget-waterLevel)*.0025f;
+                        waterSide+=(waterPan-waterSide)*.0025f;
+                        rush+=(noise-rush)*.34f;
+                        drip+=(noise-drip)*.012f;
+                        const float flow=(rush-drip)*waterLevel*(.72f+std::abs(drip)*4.f);
+                        left+=flow*(1.f-waterSide);
+                        right+=flow*(1.f+waterSide);
+                    }
                     for(auto& voice:voices)if(voice.cursor<voice.count){
                         if(voice.reference){
                             if(!voice.counted){mixed[voice.clip].fetch_add(1,std::memory_order_relaxed);voice.counted=true;}
@@ -414,6 +428,11 @@ void Sound::reload(){
 }
 void Sound::dryClick(){impl->enqueue(Recipe::Dry,{},{},{1,0,0},.44f);}
 void Sound::ui(){impl->enqueue(Recipe::Ui,{},{},{1,0,0},.40f);}
+void Sound::water(float gain,float pan){
+    const auto side=unsigned(std::lround(clamp01(.5f+.5f*pan)*255.f));
+    impl->waterControl.store(unsigned(std::lround(clamp01(gain)*255.f))|(side<<8),std::memory_order_relaxed);
+}
+float Sound::waterGain() const{return float(impl->waterControl.load()&255u)/255.f;}
 void Sound::vehicle(float speed,float throttle,float slip){
     impl->engineSpeed=speed;impl->engineLoad=clamp01(throttle);impl->tireSlip=clamp01(slip);
 }
