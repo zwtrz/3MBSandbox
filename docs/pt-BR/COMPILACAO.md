@@ -2,9 +2,9 @@
 
 # Compilação e execução
 
-O snapshot público inclui código, shaders, CMake e testes. A receita para reproduzir a versão histórica requer também o banco ADPCM `game/rev11_audio.hpp`, usado diretamente por `game/sound.cpp`. Esse cabeçalho permanece privado durante a revisão de distribuição. Os comandos abaixo descrevem a compilação verificada em cópias completas. Com apenas os arquivos públicos, o compilador falhará ao incluir o cabeçalho de áudio. A configuração verificada usa Visual Studio Build Tools 18 2026, carga **Desktop development with C++**, MSVC 14.50.35717 x64, Windows SDK 10.0.26100.0 com `fxc.exe`, CMake 4.2.3-msvc3 e Git. Python é opcional para ferramentas auxiliares e não é chamado pela suíte CTest nativa.
+O checkout público inclui código, shaders, CMake e testes. A compilação pública usa efeitos procedurais e não inclui os sons originais dos builds históricos. O cabeçalho privado `game/rev11_audio.hpp` contém gravações e amostras geradas. Se o cabeçalho estiver presente numa cópia privada, o compilador mantém o modo com o banco ADPCM. A configuração verificada usa Visual Studio Build Tools 18 2026, carga **Desktop development with C++**, MSVC 14.50.35717 x64, Windows SDK 10.0.26100.0 com `fxc.exe`, CMake 4.2.3-msvc3 e Git. Python é opcional para ferramentas auxiliares e não é chamado pela suíte CTest nativa.
 
-Com a fonte e o banco correspondente disponíveis, execute no PowerShell a partir da raiz da fonte.
+Execute os comandos no PowerShell a partir da raiz do checkout público.
 
 ```powershell
 git clone https://github.com/jrouwe/JoltPhysics.git deps/JoltPhysics

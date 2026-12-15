@@ -14,8 +14,7 @@ struct SoundInputStats {
     unsigned woodHits{}, stoneHits{}, rubberHits{}, barrelRolls{}, glassBreaks{};
 };
 
-// Provisional procedural effects. Replace or A/B these recipes against real
-// recordings during lead audio review; this module ships no recordings.
+// Procedural effects with an optional sample bank for the historical build.
 class Sound {
 public:
     Sound();
@@ -51,6 +50,7 @@ public:
     double threadMilliseconds() const;
     SoundInputStats inputStats() const{return inputEvents;}
     unsigned referencesMixed(std::string_view event={}) const;
+    unsigned markersMixed() const;
     HingeAudioStats hingeStats() const;
     bool writeReferenceTrace(const std::filesystem::path&) const;
     static int exportProof(const std::filesystem::path&);
