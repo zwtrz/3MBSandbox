@@ -6,6 +6,8 @@ Archived experimental prototype. Active development has ended. Compressedgame ex
 
 **Public build audio:** builds from this repository use procedural effects. The original sounds from the historical builds, including recordings and generated samples in the ADPCM bank, are excluded.
 
+The current vehicle, character, and tool models are placeholders. The plan called for final models directed by the owner, authored with other AI tools, and reconstructed locally at game startup, drawing on `.kkrieger`.
+
 In **New Game**, Living v7 creates a world with streets, homes, offices, and traffic. You can open doors and cabinets, pick up objects, drive, carry cargo, operate taps, and trade with a clerk. Progression includes an introductory delivery and an experimental ownership, dispute, and sale route. The scope of these systems varies by location and seed.
 
 | Action | Control |

@@ -26,4 +26,6 @@ Network v5, Neighborhood v6, and Living v7 are generation versions. Older slots 
 
 Vehicle recipes describe body shape and chassis, with wheel animation driven by travel. Nearby traffic can use physical bodies, and distant traffic uses a simplified representation. Building geometry is parametric, with rules and presets for layouts, facades, and uses. It combines hand-authored parameters with seed variation. The IMA ADPCM bank combines clips of several origins. Preview water audio uses the mixer and procedural synthesis.
 
+The vehicle, character, and tool models in the prototype were created as placeholders. The owner planned to personally direct the creation of final models using other kinds of AI tools. Following the initial design inspired by `.kkrieger`, the intent was to encode the final models as compact recipes and reconstruct their geometry when the game opened. AI tools would be used during authoring. The executable would remain independent of them. This final production stage remained a proposal.
+
 The Python harness with Git, SQLite state, and MCP tools, goals, Markdown/Obsidian notes, and QMD search supported development. The executable and native build run independently of those tools and services.
