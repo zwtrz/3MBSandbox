@@ -16,6 +16,8 @@ The audit sampled 12 seeds × 4 regions. In v6, 308 of 595 houses were flagged. 
 
 A clean copy of `01ddc78`, with all files required by the suite including the historical E11 fixture, passed 48/48 in 250.95 s. A seed 42 replay returned exit code zero from a directory initially containing only the EXE. The save profile was isolated. The rebuilt executable is 3,003,392 bytes and its SHA-256 is `E7928F2B5A36FD43ED0238EA929C62CDD8673FE601DF074C550C15C39A4F9DBB`. This verification applies to the rebuild. [Selected log](../evidence/closure-living-ctest.txt).
 
+The preview rebuild from `7a246d3` recorded 48/48 in 254.62 s in a serial run with audio muted. The EXE-only replay returned exit code 0. The new EXE is 3,004,928 bytes with SHA-256 `03C8C74D5FF8A4848D7BCBF35FC940EAC2B1BA5E9C4161D455415A5EB2EE2143`. The preview's historical evidence remains the six checks above. [Selected log](../evidence/closure-water-ctest.txt).
+
 ## Living city timing
 
 i7-11800H, RTX 3070 Laptop GPU, 1080p, seed 42, four serial runs of 30 seconds with the first 3 seconds excluded. Use `--city-pacing DIR --neighborhood --uncapped --seed 42` / `--city-pacing DIR --living --uncapped --seed 42`. All runs recorded zero focused samples.

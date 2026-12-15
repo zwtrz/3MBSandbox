@@ -16,6 +16,8 @@ A auditoria varreu 12 seeds × 4 regiões. Em v6, 308 de 595 casas foram sinaliz
 
 Uma cópia limpa de `01ddc78`, com os arquivos exigidos pela suíte incluindo o fixture histórico E11, passou 48/48 em 250,95 s. Um replay da seed 42 saiu com código zero em uma pasta que inicialmente continha só o EXE. O perfil de saves foi isolado. O executável recompilado tem 3.003.392 bytes e SHA-256 `E7928F2B5A36FD43ED0238EA929C62CDD8673FE601DF074C550C15C39A4F9DBB`. Esta verificação se refere à recompilação. [Log selecionado](../evidence/closure-living-ctest.txt).
 
+A recompilação do preview a partir de `7a246d3` registrou 48/48 em 254,62 s, em execução serial com áudio mutado. O replay com apenas o EXE terminou com código zero. O EXE novo tem 3.004.928 bytes e SHA-256 `03C8C74D5FF8A4848D7BCBF35FC940EAC2B1BA5E9C4161D455415A5EB2EE2143`. Os resultados históricos do preview continuam sendo os seis checks acima. [Log selecionado](../evidence/closure-water-ctest.txt).
+
 ## Temporização de cidade em Living
 
 i7-11800H, RTX 3070 Laptop GPU, 1080p, seed 42, quatro passagens seriais de 30 s com os primeiros 3 s excluídos. Use `--city-pacing DIR --neighborhood --uncapped --seed 42` / `--city-pacing DIR --living --uncapped --seed 42`. Todas as passagens tiveram zero amostras em foco.

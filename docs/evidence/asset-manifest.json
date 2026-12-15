@@ -54,8 +54,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42004,
     "trim_seconds": [
       0.01,
@@ -64,9 +63,10 @@
     "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 clip (dead tail trimmed).",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "wood_hit",
@@ -77,8 +77,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42014,
     "trim_seconds": [
       0.0,
@@ -87,9 +86,10 @@
     "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 wood knock (replaces noisy Rev10 wood_hit).",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "stone_hit",
@@ -100,8 +100,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42020,
     "trim_seconds": [
       0.0,
@@ -110,9 +109,10 @@
     "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 stone impact.",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "rubber_hit",
@@ -121,21 +121,21 @@
     "sha256_scope": "prepared source WAV per Rev11 manifest",
     "rightsholder": null,
     "license": "Model license recorded; output clearance pending",
-    "revision": null,
+    "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
     "acquisition_date": null,
-    "date_scope": null,
     "seed": 42900,
     "trim_seconds": [
       0.0,
       0.25
     ],
-    "steps": null,
+    "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 rubber ball bounce.",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-12-01"
   },
   {
     "id": "barrel_roll",
@@ -144,21 +144,21 @@
     "sha256_scope": "prepared source WAV per Rev11 manifest",
     "rightsholder": null,
     "license": "Model license recorded; output clearance pending",
-    "revision": null,
+    "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
     "acquisition_date": null,
-    "date_scope": null,
     "seed": 42901,
     "trim_seconds": [
       0.45,
       0.94
     ],
-    "steps": null,
+    "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 barrel roll (450ms leading silence trimmed).",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-12-01"
   },
   {
     "id": "reload",
@@ -169,8 +169,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 242013,
     "trim_seconds": [
       0.62,
@@ -179,9 +178,10 @@
     "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 reload click (620ms leading silence trimmed).",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "glass",
@@ -192,8 +192,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42022,
     "trim_seconds": [
       0.217,
@@ -202,9 +201,10 @@
     "steps": 8,
     "modifications": "Local Stable Audio 3 Small-SFX reference, trimmed to the sharp main fracture onset and falling shards.",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "wood_step",
@@ -215,8 +215,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42025,
     "trim_seconds": [
       0.0,
@@ -225,9 +224,10 @@
     "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 wood footstep.",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "hard_step",
@@ -238,8 +238,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42030,
     "trim_seconds": [
       0.09,
@@ -248,9 +247,10 @@
     "steps": 8,
     "modifications": "Restored Rev9.1 Stable Audio 3 concrete/asphalt footstep (90ms leading silence trimmed; replaces noisy Rev10 sand step).",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   },
   {
     "id": "marker",
@@ -284,21 +284,21 @@
     "sha256_scope": "prepared source WAV per Rev11 manifest",
     "rightsholder": null,
     "license": "Model license recorded; output clearance pending",
-    "revision": null,
+    "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
     "acquisition_date": null,
-    "date_scope": null,
     "seed": 43000,
     "trim_seconds": [
       2.46,
       2.76
     ],
-    "steps": null,
+    "steps": 8,
     "modifications": "Selected smooth turf brush from Rev9.1 Stable Audio 3 supplement (crest 6.3 vs s43007 spike crest 20.3).",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-12-01"
   },
   {
     "id": "earth_step",
@@ -309,8 +309,7 @@
     "license": "Model license recorded; output clearance pending",
     "revision": "05ca3857881c94a2b84026b1111c537d78f5f9f0",
     "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
-    "acquisition_date": "2026-11-30",
-    "date_scope": "generation date from matching seed, not acquisition date",
+    "acquisition_date": null,
     "seed": 42026,
     "trim_seconds": [
       0.095,
@@ -319,8 +318,9 @@
     "steps": 8,
     "modifications": "Local Stable Audio 3 Small-SFX reference, isolated first gravel footfall for the existing earth step event.",
     "use": "game/rev11_audio.hpp and both EXE variants",
-    "evidence": "Rev11 manifest; development provenance match by seed where available",
+    "evidence": "Verified prepared WAV hash and recorded generation seed; exact runtime header reproduced by repacking all twelve clips",
     "terms": "Confirm acceptance, applicable use and input provenance",
-    "decision": "pending"
+    "decision": "pending",
+    "generation_date": "2026-11-30"
   }
 ]
