@@ -1,5 +1,6 @@
 # Evidência selecionada / Selected evidence
 
+- Builds públicas com áudio procedural / Public procedural builds: [Living v7](public-procedural-living.txt) · [Water preview](public-procedural-water.txt).
 - [Living CTest](living-ctest.txt) — Extraído do log histórico, preservando nomes de testes, resultados e tempos / Extracted from the historical log, preserving test names, results, and timing.
 - [Living recompilação / Living rebuild](closure-living-ctest.txt) — Verificação da cópia limpa, sem dados pessoais / Clean-copy verification with personal data removed.
 - [Preview recompilação / Preview rebuild](closure-water-ctest.txt) — Verificação da cópia limpa, sem dados pessoais / Clean-copy verification with personal data removed.
